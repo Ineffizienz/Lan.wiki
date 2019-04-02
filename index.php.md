@@ -10,6 +10,9 @@ Die includes werden in den separaten Seiten dafür erklärt. Der Vollständigkei
 * function.php
 * controller.php
 
+
+# Funktionen
+
 `$fl = getFirstLoginByIp($con,IP);`
   
 Die Funktion _getFirstLoginByIp_ führt im Grunde nur den MySQL-Query aus der get_parameters.php aus. Sie bekommt die Variable _con_ und die Konstante _IP_ übergeben. Die Funktion wird dort näher erläuert.  
@@ -21,6 +24,9 @@ Die Funktion _getTicketStatus_ bezieht den Status des Tickets aus der Datenbank.
 `$message = new message();`  
 
 Erzeugt ein Objekt von der Klasse `message`. Sie dient in erster Linie der Ausgabe von Fehlermeldungen für die Nutzer.  
+
+
+# Funktionalitäten
 
 Die nachfolgende if-else Anweisung wird nur in ihren Grundzügen erklärt, da sie in erster Linie auf andere Dateien zurückgreift und wenig eigene Funktionialität erzeugt.  
 
