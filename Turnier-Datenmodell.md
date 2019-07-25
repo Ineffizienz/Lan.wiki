@@ -1,0 +1,1 @@
+![Datenmodell](https://github.com/Ineffizienz/Lan/blob/master/doku/tournaments.png)
